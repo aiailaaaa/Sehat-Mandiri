@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Pasien Mandiri — Klinik Sehat Mandiri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+  <div class="portal-shell">
+    <header class="portal-header">
+      <div class="portal-header-inner">
+        <a href="index.html" class="brand-lockup">
+          <div class="brand-mark"><i data-lucide="activity"></i></div>
+          <div>
+            <div class="brand-name">Klinik Sehat Mandiri</div>
+            <div class="brand-sub">Portal Pendaftaran &amp; Antrean Mandiri Pasien</div>
+          </div>
+        </a>
+        <div class="portal-controls">
+          <a href="index.html" class="btn btn-sm"><i data-lucide="home"></i> Portal Utama</a>
+          <select class="form-control form-control-sm" id="portal-role-jump" style="width: auto;"
+            aria-label="Pindah Halaman Peran">
+            <option value="pasien.html" selected>Peran: Pasien (Mandiri)</option>
+            <option value="admin.html">Peran: Admin / Resepsionis</option>
+            <option value="dokter.html">Peran: Dokter</option>
+            <option value="kasir.html">Peran: Kasir</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="portal-container" id="pasien-app">
+      <div class="panel">
+        <div class="panel-body">Memuat Portal Pasien Mandiri...</div>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/pages/pasien.js"></script>
+</body>
+
+</html>

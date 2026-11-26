@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klinik Sehat Mandiri — Portal Utama Sistem Informasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="launcher-shell">
+    <header class="launcher-topbar">
+      <div class="launcher-topbar-inner">
+        <div class="brand-lockup">
+          <div class="brand-mark"><i data-lucide="activity"></i></div>
+          <div>
+            <div class="brand-name">Klinik Sehat Mandiri</div>
+            <div class="brand-sub">Sistem Informasi Manajemen Klinik Terpadu</div>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+          <span class="badge" id="sync-badge">Memuat data...</span>
+          <button type="button" class="btn btn-sm" id="btn-reset-demo">
+            <i data-lucide="rotate-ccw"></i> Reset Data Demo
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="launcher-main">
+      <div class="launcher-hero">
+        <h1>Pilih Akses Sistem</h1>
+        <p>Masuk sesuai peran untuk menguji alur digital klinik dari pendaftaran mandiri pasien hingga cetak kuitansi kasir.</p>
+      </div>
+
+      <section class="role-grid" aria-label="Pilihan Peran">
+        <article class="role-card">
+          <div>
+            <div class="role-card-head">
+              <div class="role-icon-box"><i data-lucide="user-check"></i></div>
+              <span class="status-pill teal" id="badge-pasien-count">0 Pasien</span>
+            </div>
+            <h2 class="role-card-title">Portal Pasien Mandiri</h2>
+            <p class="role-card-desc">
+              Pendaftaran pasien baru mandiri untuk menerbitkan Nomor Rekam Medis (No. RM), ambil antrean dokter, serta pantau status antrean dan riwayat resep.
+            </p>
+          </div>
+          <div class="role-card-foot">
+            <span class="form-hint">Tata letak single-column responsif</span>
+            <a href="pasien.html" class="btn btn-primary btn-sm">
+              Masuk Portal Pasien <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div>
+            <div class="role-card-head">
+              <div class="role-icon-box"><i data-lucide="clipboard-list"></i></div>
+              <span class="status-pill amber" id="badge-admin-count">0 Antrean</span>
+            </div>
+            <h2 class="role-card-title">Admin / Resepsionis</h2>
+            <p class="role-card-desc">
+              Kelola master data pasien terdaftar, pendaftaran pasien walk-in, pengaturan jadwal praktik dokter, dan pemantauan antrean harian klinik.
+            </p>
+          </div>
+          <div class="role-card-foot">
+            <span class="form-hint">Meja depan &amp; operasional</span>
+            <a href="admin.html" class="btn btn-sm">
+              Masuk Admin <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div>
+            <div class="role-card-head">
+              <div class="role-icon-box"><i data-lucide="stethoscope"></i></div>
+              <span class="status-pill blue" id="badge-dokter-count">0 Menunggu/Periksa</span>
+            </div>
+            <h2 class="role-card-title">Dokter Pemeriksa</h2>
+            <p class="role-card-desc">
+              Lihat daftar antrean khusus jadwal dokter, panggil pasien ke ruang periksa, catat keluhan, diagnosis, tindakan medis, dan resep obat ke kasir.
+            </p>
+          </div>
+          <div class="role-card-foot">
+            <span class="form-hint">Poli Umum, Gigi &amp; Anak</span>
+            <a href="dokter.html" class="btn btn-sm">
+              Masuk Dokter <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <article class="role-card">
+          <div>
+            <div class="role-card-head">
+              <div class="role-icon-box"><i data-lucide="receipt"></i></div>
+              <span class="status-pill amber" id="badge-kasir-count">0 Tagihan</span>
+            </div>
+            <h2 class="role-card-title">Kasir &amp; Pembayaran</h2>
+            <p class="role-card-desc">
+              Hitung rincian biaya jasa pemeriksaan dan resep obat pasien selesai periksa, proses pembayaran tunai maupun non-tunai, serta cetak kuitansi resmi.
+            </p>
+          </div>
+          <div class="role-card-foot">
+            <span class="form-hint">Tagihan &amp; cetak kuitansi</span>
+            <a href="kasir.html" class="btn btn-sm">
+              Masuk Kasir <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </section>
+
+<div class="flow-strip" aria-label="Alur Pengujian End-to-End">
+        <div class="flow-step">
+          <div class="flow-step-num">Tahap 1</div>
+          <div class="flow-step-title">Pasien Daftar / Antre</div>
+          <div class="flow-step-desc">Di pasien.html, daftar baru atau ambil antrean mandiri</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step-num">Tahap 2</div>
+          <div class="flow-step-title">Monitor Resepsionis</div>
+          <div class="flow-step-desc">Otomatis tampil di admin.html bersama pasien walk-in</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step-num">Tahap 3</div>
+          <div class="flow-step-title">Pemeriksaan Dokter</div>
+          <div class="flow-step-desc">Di dokter.html, panggil pasien &amp; simpan rekam medis + resep</div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-step-num">Tahap 4</div>
+          <div class="flow-step-title">Pembayaran Kasir</div>
+          <div class="flow-step-desc">Di kasir.html, proses tagihan otomatis &amp; cetak kuitansi</div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const S = window.ClinicStore;
+
+      function updateSummary(data) {
+        if (!data) return;
+        const today = S.getTodayStr();
+        const todayQueues = data.queues.filter((q) => q.tanggal_antrean === today && q.status !== 'Dibatalkan');
+        const activeDocQueues = todayQueues.filter((q) => q.status === 'Menunggu' || q.status === 'Diperiksa');
+        const pendingTx = data.transactions.filter((t) => t.status_bayar === 'Belum Lunas');
+
+        document.getElementById('badge-pasien-count').textContent = `${data.patients.length} Terdaftar`;
+        document.getElementById('badge-admin-count').textContent = `${todayQueues.length} Antrean Hari Ini`;
+        document.getElementById('badge-dokter-count').textContent = `${activeDocQueues.length} Menunggu / Periksa`;
+        document.getElementById('badge-kasir-count').textContent = `${pendingTx.length} Tagihan Pending`;
+
+        const modeLabel = S.getMode() === 'api' ? 'Terhubung Server PHP/JSON' : 'Penyimpanan Lokal Browser';
+        document.getElementById('sync-badge').textContent = `${modeLabel} · ${S.getTodayDay()}, ${S.formatDateId(today)}`;
+        S.refreshIcons();
+      }
+
+      document.getElementById('btn-reset-demo').addEventListener('click', async () => {
+        try {
+          const res = await S.resetDemo();
+          S.toast(res.message);
+        } catch (err) {
+          S.toast(err.message, true);
+        }
+      });
+
+      S.init(updateSummary);
+    });
+  </script>
+</body>
+</html>
